@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Portofolio profesional Kadek Duwi Aditiya — akuntansi, keuangan, organisasi, riset, dan kepemimpinan.">
+  <title>Kadek Duwi Aditiya — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#142238;--line:rgba(203,218,239,.13);--text:#edf3fb;--muted:#9aabc1;--accent:#8bd3c7;--accent2:#c4a7ff;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;overflow-x:hidden}body{overflow-x:hidden}img,svg,video{max-width:100%}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{position:fixed;inset:0 0 auto;z-index:20;background:rgba(11,18,32,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.06em;font-size:19px}.brand span{color:var(--accent)}.nav-links{display:flex;gap:27px;align-items:center;color:var(--muted);font-size:13px}.nav-links a:hover,.nav-links a.active{color:var(--accent)}.nav-cta{border:1px solid rgba(139,211,199,.45);padding:9px 15px;border-radius:9px;color:var(--accent)}.menu-btn{display:none;background:none;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px 11px}
+    .hero{min-height:760px;padding:160px 0 100px;display:flex;align-items:center;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:580px;height:580px;border-radius:50%;right:-100px;top:90px;background:radial-gradient(circle,rgba(139,211,199,.13),transparent 68%);pointer-events:none;animation:ambientFloat 11s ease-in-out infinite alternate}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:80px;align-items:center;position:relative}.eyebrow{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.18em;font-weight:700;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";height:1px;width:28px;background:var(--accent)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(48px,7vw,82px)/1.06 Manrope,sans-serif;letter-spacing:-.075em;margin:23px 0}.gradient{background:linear-gradient(110deg,#edf3fb 20%,#8bd3c7 70%,#c4a7ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{max-width:650px;color:#aab9cc;font-size:17px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:10px;font-weight:700;font-size:13px;transition:.25s;border:1px solid transparent;cursor:pointer}.btn-primary{background:var(--accent);color:#0b1720}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px #8bd3c733}.btn-ghost{border-color:var(--line);color:var(--text)}.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}.hero-note{font-size:12px;color:#71839b;margin-top:27px}.profile-card{background:linear-gradient(145deg,#18283e,#101a2a);border:1px solid var(--line);padding:27px;border-radius:20px;box-shadow:0 30px 90px #0005;position:relative}.profile-card:after{content:"";position:absolute;inset:10px -10px -10px 10px;border:1px solid rgba(139,211,199,.2);border-radius:20px;z-index:-1}.monogram{height:210px;border-radius:14px;background:radial-gradient(circle at 70% 20%,#385a68,transparent 42%),linear-gradient(145deg,#20384a,#101c2e);display:grid;place-items:center;font:800 72px Manrope,sans-serif;letter-spacing:-.1em;color:#b8e7df}
+    .profile-photo-wrap{height:310px;overflow:hidden;position:relative;background:#142438;border:1px solid rgba(139,211,199,.22);padding:0}
+    .profile-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:13px;transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .7s}
+    .profile-photo-wrap.photo-unavailable:after{content:"KDA";position:absolute;inset:0;display:grid;place-items:center;font:800 64px Manrope,sans-serif;letter-spacing:-.08em;color:#b8e7df;background:radial-gradient(circle at 70% 20%,#385a68,transparent 42%),linear-gradient(145deg,#20384a,#101c2e)}
+
+    .profile-card:hover .profile-photo{transform:scale(1.035);filter:saturate(1.06)}
+    @media(max-width:760px){.profile-photo-wrap{height:clamp(250px,72vw,380px)}}
+.card-label{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.14em;margin:23px 0 6px}.card-name{font:700 20px Manrope;margin-bottom:4px}.card-role{color:var(--muted);font-size:13px}.mini-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:23px}.mini-stat{padding:13px;background:#ffffff08;border:1px solid var(--line);border-radius:10px}.mini-stat strong{display:block;font:700 19px Manrope;color:var(--accent)}.mini-stat span{font-size:11px;color:var(--muted)}
+    section{padding:100px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}.kicker{font-size:11px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;font-weight:700}.section-title{font:800 clamp(32px,4vw,48px)/1.15 Manrope;letter-spacing:-.06em;margin:10px 0 0}.section-desc{max-width:430px;color:var(--muted);font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}.about-copy{font-size:17px;color:#b5c2d2}.about-copy p{margin-bottom:17px}.focus-list{display:grid;gap:12px}.focus-item{display:flex;gap:15px;padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.focus-icon{width:37px;height:37px;display:grid;place-items:center;border-radius:10px;background:#8bd3c71a;color:var(--accent);flex-shrink:0}.focus-item strong{display:block;font-size:14px}.focus-item span{font-size:12px;color:var(--muted)}
+    .dark-section{background:#0e1828;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.timeline{position:relative;display:grid;gap:18px}.timeline:before{content:"";position:absolute;left:9px;top:12px;bottom:12px;width:1px;background:linear-gradient(var(--accent),#c4a7ff44)}.timeline-item{position:relative;padding:0 0 12px 38px}.timeline-item:before{content:"";position:absolute;left:3px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #8bd3c71a}
+    .timeline-item:first-child .timeline-card{background:linear-gradient(115deg,rgba(139,211,199,.09),var(--panel) 55%);border-color:rgba(139,211,199,.34);box-shadow:0 14px 38px rgba(0,0,0,.13)}
+    .timeline-item:first-child:before{box-shadow:0 0 0 5px #8bd3c71a,0 0 22px rgba(139,211,199,.38)}
+    .timeline-item:first-child .timeline-card h3{font-size:18px}
+.timeline-card{padding:22px 24px;border:1px solid var(--line);background:var(--panel);border-radius:14px}.timeline-top{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.timeline-card h3{font:700 17px Manrope;margin:0 0 4px}.org{color:var(--accent);font-size:13px}.date{font-size:11px;color:var(--muted);padding:5px 9px;border:1px solid var(--line);border-radius:7px;height:max-content}
+    .date.live-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 11px;color:#baf4e8;background:rgba(80,190,164,.10);border:1px solid rgba(139,211,199,.42);border-radius:999px;font-weight:700;letter-spacing:.02em;box-shadow:0 0 0 0 rgba(139,211,199,.25);animation:liveGlow 2.2s ease-in-out infinite}
+    .live-dot{width:7px;height:7px;border-radius:50%;background:#75e3c6;box-shadow:0 0 0 0 rgba(117,227,198,.65);animation:livePulse 1.6s ease-out infinite}
+    @keyframes livePulse{0%{box-shadow:0 0 0 0 rgba(117,227,198,.6)}70%{box-shadow:0 0 0 7px rgba(117,227,198,0)}100%{box-shadow:0 0 0 0 rgba(117,227,198,0)}}
+    @keyframes liveGlow{0%,100%{box-shadow:0 0 0 0 rgba(139,211,199,0)}50%{box-shadow:0 0 18px rgba(139,211,199,.13)}}
+    @media(prefers-reduced-motion:reduce){.date.live-badge,.live-dot{animation:none}}
+    @keyframes ambientFloat{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-35px,24px,0) scale(1.08)}}
+    @keyframes heroEntry{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    .hero .eyebrow{animation:heroEntry .7s .08s both}
+    .hero h1{animation:heroEntry .8s .18s both}
+    .hero .hero-copy{animation:heroEntry .8s .3s both}
+    .hero .hero-actions{animation:heroEntry .8s .42s both}
+    .org-card{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+    .project-card{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(139,211,199,.075),var(--panel) 62%)}
+    .project-topline{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .project-tag{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:800}
+    .project-arrow{font-size:20px;color:var(--accent);transition:transform .25s ease}
+    .project-card:hover .project-arrow{transform:translate(3px,-3px)}
+    .project-link{display:inline-flex;align-items:center;gap:8px;margin-top:17px;color:var(--accent);font-size:12px;font-weight:800}
+    .project-link:hover{gap:13px}
+
+
+.timeline-card p{color:var(--muted);font-size:13px;margin:14px 0 0;overflow-wrap:anywhere}
+    .about-copy p,.timeline-card p,.edu-card p,.skill-card p,.org-card p,.contact p{text-align:justify;text-justify:inter-word}.award-card p{text-align:left;text-wrap:pretty}
+    .education-grid,.skills-grid,.award-grid,.org-grid{align-items:stretch}
+    .edu-card,.skill-card,.award-card,.org-card{height:100%;display:flex;flex-direction:column}
+    .edu-card p,.skill-card p,.award-card p,.org-card p{flex:1}
+    .edu-date,.org-card span{margin-top:16px}.award-card small{margin-top:auto;padding-top:16px}
+    .skill-card{min-height:176px}
+    .award-card{min-height:210px}
+    .org-card{min-height:190px}
+.org-card,.award-card,.edu-card,.skill-card,.contact-link{min-width:0;overflow-wrap:anywhere}
+    .education-grid,.skills-grid,.award-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.edu-card,.skill-card,.award-card{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}.edu-card:hover,.skill-card:hover,.award-card:hover,.org-card:hover{transform:translateY(-5px);border-color:rgba(139,211,199,.38);box-shadow:0 16px 36px rgba(0,0,0,.16)}.edu-card h3,.skill-card h3{font:700 16px Manrope;margin:0 0 7px}.edu-card p{font-size:13px;color:var(--muted);margin:0}.edu-date{color:var(--accent);font-size:11px;margin-top:16px}.skills-grid{grid-template-columns:repeat(3,1fr)}.skill-card{min-height:150px}.skill-card .symbol{font-size:21px;color:var(--accent);margin-bottom:17px}.skill-card p{font-size:12px;color:var(--muted);margin:0}.award-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;column-gap:15px;row-gap:15px}.award-card{position:relative;overflow:hidden}.award-card:after{content:"";position:absolute;width:90px;height:90px;right:-38px;top:-38px;border:1px solid #8bd3c733;border-radius:50%}.award-card .award-type{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--accent)}.award-card h3{font:700 15px/1.4 Manrope;margin:10px 0 7px}.award-card p{font-size:12px;color:var(--muted);margin:0}.award-card small{display:block;color:#70839c;margin-top:14px}
+    .org-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.org-card{padding:22px;border:1px solid var(--line);background:var(--panel);border-radius:14px}.org-card h3{font:700 15px Manrope;margin:0 0 6px}.org-card p{font-size:12px;color:var(--muted);margin:0}.org-card span{display:inline-block;color:var(--accent);font-size:11px;margin-top:14px}
+    .contact{background:linear-gradient(135deg,#13243a,#101b2c);border:1px solid var(--line);border-radius:20px;padding:50px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.contact h2{font:800 clamp(32px,4vw,47px)/1.12 Manrope;letter-spacing:-.06em;margin:10px 0 14px}.contact p{color:var(--muted);font-size:14px;max-width:480px}.contact-links{display:grid;gap:12px}.contact-link{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;font-size:13px;overflow-wrap:anywhere}.contact-link:hover{border-color:var(--accent);color:var(--accent)}.contact-link b{color:var(--accent);font-size:11px;min-width:62px}.footer{padding:28px 0;color:#71839b;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}.reveal.show{opacity:1;transform:translateY(0)}.progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);z-index:40;width:0}.backtop{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#15243a;color:var(--accent);cursor:pointer;opacity:0;pointer-events:none;transition:.2s}.backtop.visible{opacity:1;pointer-events:auto}
+    @media(max-width:900px){
+      .wrap{width:min(100% - 40px,var(--max))}
+      .hero-grid{grid-template-columns:1fr  .82fr;gap:34px}
+      .nav-links{gap:14px;font-size:12px}
+      .about-grid{gap:30px}
+      .contact{padding:38px}
+      .section-desc{max-width:360px}
+    }
+    @media(max-width:760px){
+      .nav-inner{height:68px}
+      .menu-btn{display:block}
+      .nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:#0e1828;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:8px;font-size:14px}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:9px 4px}
+      .nav-cta{text-align:center}
+      .hero{padding:125px 0 75px;min-height:auto}
+      .hero-grid{grid-template-columns:1fr;gap:42px}
+      .hero-copy{font-size:15px}
+      .profile-card{max-width:100%}
+      .monogram{height:170px}
+      .about-grid,.contact{grid-template-columns:1fr}
+      .section-head{display:block}
+      .section-desc{margin-top:15px;max-width:560px}
+      section{padding:76px 0}
+      .education-grid,.award-grid,.org-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .contact{padding:30px 24px}
+    }
+    @media(max-width:520px){
+      .wrap{width:calc(100% - 32px)}
+      h1{font-size:clamp(46px,14vw,66px)}
+      .hero-actions{display:grid;grid-template-columns:1fr}
+      .hero-actions .btn{width:100%}
+      .monogram{height:145px;font-size:60px}
+      .profile-card{padding:19px}
+      .education-grid,.award-grid,.org-grid,.skills-grid{grid-template-columns:1fr}
+      .timeline-item{padding-left:29px}
+      .timeline-card{padding:17px}
+      .timeline-top{display:block}
+      .date{display:inline-block;margin-top:9px}
+      .contact{padding:26px 18px}
+      .about-copy p,.timeline-card p,.edu-card p,.skill-card p,.award-card p,.org-card p,.contact p{line-height:1.7}
+      .skill-card,.award-card,.org-card{min-height:0}
+
+      .contact-link{font-size:12px;align-items:flex-start}
+      .contact-link b{min-width:55px}
+      .footer-inner{display:block}
+      .footer-inner span{display:block;margin-top:8px}
+      .backtop{right:14px;bottom:14px}
+    }
+    @media(max-width:360px){
+      .wrap{width:calc(100% - 26px)}
+      .brand{font-size:17px}
+      .contact-link{display:block}
+      .contact-link b{display:block;margin-bottom:4px}
+    }
+
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">KDA<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#about">Tentang</a><a href="#experience">Pengalaman</a><a href="#education">Pendidikan</a><a href="#skills">Keahlian</a><a href="#achievements">Prestasi</a><a href="#research">Karya</a><a href="#contact" class="nav-cta">Hubungi saya ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <div class="eyebrow">Portfolio · Professional profile</div>
+          <h1>Kadek Duwi<br><span class="gradient">Aditiya.</span></h1>
+          <p class="hero-copy">Saya memiliki ketertarikan dan pengalaman pada akuntansi, manajemen keuangan, pengelolaan operasional, serta kepemimpinan tim. Saya menggabungkan ketelitian, pemikiran analitis, komunikasi, dan orientasi pada pencapaian untuk terus berkembang secara profesional.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#experience">Jelajahi portofolio <span>↘</span></a>
+            <a class="btn btn-ghost" href="https://drive.google.com/file/d/1gqzDSH3cYUgYLXZUkw-GRWUZKJJHqA3Q/view" target="_blank" rel="noopener">Motto hidup ↗</a>
+          </div>
+          <p class="hero-note">Kabupaten Buleleng, Bali · Terbuka untuk kesempatan profesional</p>
+        </div>
+        <aside class="profile-card reveal" aria-label="Ringkasan profil">
+          <div class="monogram profile-photo-wrap"><img class="profile-photo" src="https://i.imageupload.app/f5ed62b4c006de22f2ac.jpeg" alt="Foto profil Kadek Duwi Aditiya" loading="eager" fetchpriority="high" onerror="this.style.display='none';this.parentElement.classList.add('photo-unavailable')"></div>
+          <div class="card-label">Professional profile</div>
+          <div class="card-name">Kadek Duwi Aditiya</div>
+          <div class="card-role">Akuntansi · Keuangan · Kepemimpinan</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">01 / About</div><h2 class="section-title">Tentang saya</h2></div></div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>Saya merupakan lulusan Program Studi Akuntansi Sektor Publik, Universitas Pendidikan Ganesha. Perjalanan akademik di bidang akuntansi dan pengalaman profesional memperluas perspektif saya terhadap keuangan, operasional, pelayanan, dan kepemimpinan tim.</p>
+            <p>Selama studi dan pengalaman kerja, saya terbiasa menggunakan Microsoft Excel serta perangkat lunak akuntansi untuk membantu penyusunan laporan, analisis, dan pemahaman praktik audit maupun perpajakan.</p>
+            <p>Saya senang bekerja secara detail, berpikir analitis, berkolaborasi, dan terbuka terhadap pembelajaran baru di sektor publik maupun swasta.</p>
+          </div>
+          <div class="focus-list reveal">
+            <div class="focus-item"><div class="focus-icon">⌁</div><div><strong>Analytical thinking</strong><span>Mengolah informasi dan memahami proses keuangan secara sistematis.</span></div></div>
+            <div class="focus-item"><div class="focus-icon">▤</div><div><strong>Financial administration</strong><span>Dokumentasi, pengarsipan, rekapitulasi, dan administrasi keuangan.</span></div></div>
+            <div class="focus-item"><div class="focus-icon">◎</div><div><strong>Leadership & collaboration</strong><span>Pengalaman memimpin organisasi dan bekerja dalam tim.</span></div></div>
+            <div class="focus-item"><div class="focus-icon">↗</div><div><strong>Continuous learning</strong><span>Terbuka terhadap tantangan dan pengembangan kompetensi.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">02 / Experience</div><h2 class="section-title">Pengalaman kerja</h2></div></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="timeline-card"><div class="timeline-top"><div><h3>Store Manager</h3><div class="org">Badilan Group</div></div><span class="date live-badge"><span class="live-dot" aria-hidden="true"></span>Saat ini</span></div><p>Mengelola operasional harian toko, mengoordinasikan promotor dan pembagian tugas, memantau KPI serta pencapaian target penjualan, dan mengawasi aktivitas promosi, pelayanan pelanggan, serta ketersediaan produk.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-card"><div class="timeline-top"><div><h3>Analis Keuangan</h3><div class="org">PT Edie Arta Motor Indonesia</div></div><span class="date">Feb 2026 — Jun 2026</span></div><p>Melakukan pay control dan filter purchase order (PO).</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-card"><div class="timeline-top"><div><h3>Staf Keuangan · Magang</h3><div class="org">Dinas Pekerjaan Umum dan Tata Ruang Kabupaten Buleleng</div></div><span class="date">Agu 2025 — Des 2025</span></div><p>Terlibat dalam pemeriksaan dan pengarsipan dokumen, pengelolaan dokumen GU KKPD, UP/GU/TU, LS dan transfer, input data realisasi anggaran, penyusunan rekap laporan, serta pengelolaan dokumen SPJ seperti checklist, kartu kendali, dan arsip bulanan.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">03 / Education</div><h2 class="section-title">Pendidikan</h2></div></div>
+        <div class="education-grid">
+          <article class="edu-card reveal"><h3>Universitas Pendidikan Ganesha</h3><p>Akuntansi Sektor Publik · D4</p><div class="edu-date">Agustus 2022 — Agustus 2026</div></article>
+          <article class="edu-card reveal"><h3>SMA Negeri Bali Mandara</h3><p>Jurusan Ilmu Pengetahuan Alam</p><div class="edu-date">Maret 2019 — Maret 2022</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">04 / Capabilities</div><h2 class="section-title">Keahlian</h2></div></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="symbol">▦</div><h3>Microsoft Office</h3><p>Menggunakan Microsoft Word, Excel, dan PowerPoint untuk mengolah dokumen dan data, melakukan perhitungan, serta menyiapkan materi presentasi.</p></article>
+          <article class="skill-card reveal"><div class="symbol">⌗</div><h3>Akuntansi & keuangan</h3><p>Memahami laporan keuangan, administrasi keuangan, penatausahaan, serta pemeriksaan dan pengelolaan dokumen transaksi.</p></article>
+          <article class="skill-card reveal"><div class="symbol">◫</div><h3>Analisis</h3><p>Menelaah informasi secara sistematis, memperhatikan detail, dan menggunakan data untuk mendukung pekerjaan serta penyelesaian masalah.</p></article>
+          <article class="skill-card reveal"><div class="symbol">◎</div><h3>Communication</h3><p>Menyampaikan informasi dan gagasan secara jelas, menyesuaikan komunikasi dengan lawan bicara, serta membangun koordinasi kerja.</p></article>
+          <article class="skill-card reveal"><div class="symbol">↗</div><h3>Public speaking</h3><p>Menyampaikan materi dan gagasan di hadapan audiens melalui presentasi, kegiatan organisasi, serta forum akademik.</p></article>
+          <article class="skill-card reveal"><div class="symbol">◇</div><h3>Teamwork</h3><p>Bekerja sama dalam tim, membagi dan mengoordinasikan tugas, serta menjaga komunikasi untuk mendukung penyelesaian kegiatan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">05 / Recognition</div><h2 class="section-title">Prestasi & penghargaan</h2></div></div>
+        <div class="award-grid">
+          <article class="award-card reveal"><div class="award-type">Research · 2025</div><h3>PKM-RSH Didanai</h3><p>Penulis penelitian “Tri Kaya Parisudha sebagai Pilar Etika Bisnis: Menguji Pengaruhnya Terhadap Keberlanjutan UMKM di Bali dengan Pendekatan Eksplanatori.”</p><small>Program Kreativitas Mahasiswa bidang Riset Sosial Humaniora</small></article>
+          <article class="award-card reveal"><div class="award-type">Academic · 2024</div><h3>Best Presenter — Teams 2024</h3><p>Certificate of Appreciation dari Fakultas Ekonomi, Universitas Pendidikan Ganesha.</p><small>Oktober 2024</small></article>
+          <article class="award-card reveal"><div class="award-type">Academic · 2024</div><h3>Best Paper — Teams 2024</h3><p>Certificate of Appreciation dari Fakultas Ekonomi, Universitas Pendidikan Ganesha.</p><small>Oktober 2024</small></article>
+          <article class="award-card reveal"><div class="award-type">Leadership · 2024</div><h3>Runner-Up II Duta GenRe Undiksha</h3><p>Pengakuan atas kemampuan public speaking, advokasi remaja, serta pemahaman isu generasi muda.</p><small>Jan 2024</small></article>
+          <article class="award-card reveal"><div class="award-type">Leadership · 2023</div><h3>LKMM-TD — Peserta Terbaik 1</h3><p>Peserta terbaik 1 pelatihan keterampilan manajemen tingkat dasar dengan fokus pada leadership, problem solving, manajemen organisasi, dan pengembangan program kerja.</p><small>2023</small></article>
+          <article class="award-card reveal"><div class="award-type">Community · 2022</div><h3>Enjoying Delegation Participation Activating Camp</h3><p>Berpartisipasi sebagai delegasi dalam Activating Camp oleh Universitas Prasetiya Mulya.</p><small>Publikasi AIESEC Universitas Prasetiya Mulya · April 2021</small></article>
+          <article class="award-card reveal"><div class="award-type">Sport · 2022</div><h3>Juara 3 — Gerak Jalan 45 KM</h3><p>Lomba gerak jalan tingkat Kabupaten Buleleng.</p><small>Jan 2022</small></article>
+          <article class="award-card reveal"><div class="award-type">Leadership · 2022</div><h3>Best Leadership — SMAN Bali Mandara</h3><p>Penghargaan kepemimpinan atas dedikasi, integritas, dan kontribusi organisasi.</p><small>Jan 2022</small></article>
+          <article class="award-card reveal"><div class="award-type">Academic · 2021</div><h3>Top 10 — Udayana University Electrical and Computer Competition</h3><p>Masuk 10 besar kompetisi yang diselenggarakan Universitas Udayana.</p><small>Publikasi resmi April 2021</small></article>
+          <article class="award-card reveal"><div class="award-type">Sport · 2021</div><h3>Juara 1 — Kejuaraan Karate Antar Pelajar</h3><p>Tingkat Kabupaten Buleleng, diselenggarakan Dinas Pendidikan, Kepemudaan, dan Olahraga.</p><small>Jan 2021</small></article>
+          <article class="award-card reveal"><div class="award-type">Competition · 2021</div><h3>Juara 2 — National Creative Video Competition</h3><p>Berperan sebagai sutradara; kompetisi menilai kreativitas, pesan, dan kualitas produksi video.</p></article>
+          <article class="award-card reveal"><div class="award-type">Competition · 2021</div><h3>Juara 2 — National Scientific Writing Competition</h3><p>Kompetisi karya tulis ilmiah tingkat nasional yang diselenggarakan Universitas Tadulako.</p><small>Jan 2022 · Tahun kompetisi 2021</small></article>
+          <article class="award-card reveal"><div class="award-type">Competition · 2021</div><h3>Juara 1 — National Proposal Competition</h3><p>Kompetisi proposal tingkat nasional yang diselenggarakan Universitas Jenderal Achmad Yani.</p><small>Publikasi resmi Juli 2021</small></article>
+          <article class="award-card reveal"><div class="award-type">Competition · 2021</div><h3>Juara 3 — National Scientific Writing Competition</h3><p>Kompetisi karya tulis ilmiah tingkat nasional oleh BEM Fakultas Pertanian, Universitas Warmadewa.</p><small>Publikasi resmi Maret 2021</small></article>
+          <article class="award-card reveal"><div class="award-type">Academic · 2020</div><h3>1st Winner — National Scientific Writing Competition</h3><p>Juara pertama karya tulis ilmiah tingkat nasional pada Youth Science Week 2020.</p><small>Jan 2020</small></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="research">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">06 / Research & work</div><h2 class="section-title">Karya & penelitian</h2></div></div>
+        <div class="org-grid">
+          <article class="org-card reveal"><h3>Tri Kaya Parisudha untuk UMKM Berkelanjutan</h3><p>Model pengembangan UMKM beretika berbasis nilai Tri Kaya Parisudha serta prinsip keberlanjutan ekonomi dan sosial di Bali. Berkaitan dengan penelitian PKM-RSH yang memperoleh pendanaan tahun 2025.</p><span>Riset · 2025</span></article>
+          <article class="org-card reveal"><h3>Analisis SAP & Pencegahan Fraud</h3><p>Studi mengenai implementasi Standar Akuntansi Pemerintahan dan strategi mitigasi risiko fraud melalui penguatan sistem pengendalian internal daerah.</p><span>Akuntansi sektor publik · Penelitian</span></article>
+          <article class="org-card reveal"><h3>Automatic Waste Sorting System Berbasis IoT ESP8266</h3><p>Penelitian mengenai pengembangan sistem pemilahan sampah otomatis dengan memanfaatkan mikrokontroler ESP8266 dan teknologi Internet of Things (IoT).</p><span>Teknologi · Penelitian</span></article>
+          <article class="org-card reveal project-card">
+            <div class="project-topline"><span class="project-tag">Digital project</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+            <h3>Aksara Jiwa</h3>
+            <p>Ruang digital untuk gagasan, refleksi, dan tulisan filosofis tentang hal-hal yang tak selalu mampu diucapkan. Menggabungkan eksplorasi literasi dengan pengalaman membaca yang minimalis.</p>
+            <a class="project-link" href="https://aksarajiwaadit.github.io/readme/" target="_blank" rel="noopener noreferrer">Kunjungi website <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="organization">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">07 / Leadership</div><h2 class="section-title">Organisasi & relawan</h2></div></div>
+        <div class="org-grid">
+          <article class="org-card reveal"><h3>Ketua HMJ Ekonomi & Akuntansi</h3><p>Memimpin 34 orang fungsionaris, mengelola kegiatan akademik dan sosial, serta membangun budaya organisasi yang profesional, kolaboratif, dan berorientasi prestasi.</p><span>Feb 2024 — Feb 2025</span></article>
+          <article class="org-card reveal"><h3>Duta GenRe — Universitas Pendidikan Ganesha</h3><p>Menjadi perwakilan mahasiswa dalam mengampanyekan program Generasi Berencana, memberikan edukasi mengenai kesehatan reproduksi, perencanaan masa depan, dan penguatan karakter remaja melalui kampanye serta sosialisasi di lingkungan kampus.</p><span>2024 — 2025</span></article>
+          <article class="org-card reveal"><h3>Sekretaris Biro Hukum — Panswasra REMA Undiksha</h3><p>Mengelola administrasi dan dokumentasi hukum internal, menyusun draf kebijakan organisasi, serta mendukung koordinasi antarbagian untuk memastikan fungsi pengawasan mahasiswa berjalan tertib.</p><span>2024 — 2025</span></article>
+          <article class="org-card reveal"><h3>Relawan Pajak — Direktorat Jenderal Pajak</h3><p>Mendampingi wajib pajak dalam pelaporan SPT, membantu administrasi perpajakan digital, dan mengedukasi masyarakat mengenai literasi pajak dasar.</p><span>Agu 2024 — Mar 2025</span></article>
+          <article class="org-card reveal"><h3>Bidang 1 — HMJ Ekonomi & Akuntansi</h3><p>Terlibat dalam perencanaan dan pelaksanaan workshop, seminar, serta program peningkatan kompetensi mahasiswa di lingkungan jurusan.</p><span>2023 — 2024</span></article>
+          <article class="org-card reveal"><h3>Sekretaris Bidang 2 — FORKOM OSIS se-Kabupaten Buleleng</h3><p>Mengoordinasikan program kerja lintas sekolah, mendukung pengembangan kapasitas kepemimpinan pengurus OSIS, serta memastikan kegiatan kolaboratif yang memperkuat jaringan organisasi siswa di tingkat daerah.</p><span>2021 — 2022</span></article>
+          <article class="org-card reveal"><h3>Ketua OSIS — SMA Negeri Bali Mandara</h3><p>Memimpin koordinasi pengurus OSIS di lingkungan sekolah berasrama serta mendukung pelaksanaan program pengembangan karakter, kegiatan akademik, dan aktivitas sosial siswa.</p><span>Mar 2020 — Mar 2021</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact reveal">
+          <div><div class="kicker">08 / Get in touch</div><h2>Mari terhubung<br><span class="gradient">dan berkolaborasi.</span></h2><a class="btn btn-primary" href="mailto:kadekduwiaditiya@gmail.com">Kirim email ↗</a></div>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:kadekduwiaditiya@gmail.com"><b>EMAIL</b> kadekduwiaditiya@gmail.com</a>
+            <a class="contact-link" href="tel:+6285858101617"><b>PHONE</b> +62 858 5810 1617</a>
+            <a class="contact-link" href="https://drive.google.com/file/d/1gqzDSH3cYUgYLXZUkw-GRWUZKJJHqA3Q/view" target="_blank" rel="noopener"><b>MOTTO</b> Lihat motto hidup ↗</a>
+            <a class="contact-link" href="https://share.google/s8Ki4iZDtuEvptCzq" target="_blank" rel="noopener"><b>PORTFOLIO</b> Lihat dokumen pendukung ↗</a>
+            <div class="contact-link"><b>LOCATION</b> Kabupaten Buleleng, Bali</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><strong>KDA. · Kadek Duwi Aditiya</strong></div></footer>
+  <button class="backtop" id="backtop" aria-label="Kembali ke atas">↑</button>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open);menuBtn.textContent=open?'✕':'☰'});
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.setProperty('--reveal-delay',(i%4)*85+'ms');observer.observe(el)});
+    const progress=document.getElementById('progress'),backtop=document.getElementById('backtop');
+    window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';backtop.classList.toggle('visible',scrollY>500)},{passive:true});
+    backtop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    const yearNode=document.getElementById('year');if(yearNode)yearNode.textContent=new Date().getFullYear();
+    const sections=[...document.querySelectorAll('main section[id]')],links=[...navLinks.querySelectorAll('a[href^="#"]')];
+    const activeObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});
+    sections.forEach(s=>activeObserver.observe(s));
+  </script>
+</body>
+</html>
